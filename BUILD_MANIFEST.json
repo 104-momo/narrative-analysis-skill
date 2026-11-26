@@ -1,0 +1,44 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "bbbd768640065191a26cc88903e39339654f66e91634dd1bc6f0fd732fbf8fca",
+    "references/capabilities/nar-actant-character.md": "32b704496e42a23b81fc8bb5d85faebc993190301617ab9c7906bd77844e9a88",
+    "references/capabilities/nar-autofiction.md": "50117e95ac90ace2d46ffd027c91418591d3a8cefc4282d26b63af6bda5bd5cf",
+    "references/capabilities/nar-communication-layers.md": "196fa5a8374f478d4e7f683800e323f6f40766e3f5c1da48a9733bcb2352838d",
+    "references/capabilities/nar-focalization.md": "9ca972985c44a46343b55418387eea7c147b3eb5092bb307a8084699f5fb8f6b",
+    "references/capabilities/nar-ideology-pov.md": "1018b06c8bfb7c0e6be195ead087155066ec6bac2562cbbfde63a467ea7b5793",
+    "references/capabilities/nar-lyric-narratology.md": "c7bf8e7c48c2e2099d4ad40c9b6f2edbefc436cf20dea9ec53170c73a5c3b677",
+    "references/capabilities/nar-multi-narrator-structure.md": "91fdabb770d89dbfbe9e43a21b3d35ef27210df9cddd0d7f6d8737c4537dfdce",
+    "references/capabilities/nar-narrative-test.md": "d1cc6e58faf0b5614abcbe86874e43ad5b53d32faaee683c7080030a61bc175f",
+    "references/capabilities/nar-narrative-time.md": "ec8d2f30b0fbd974be330207d3b3237fb303ccf09b267c2a8b0f512f8b35c4e5",
+    "references/capabilities/nar-narrator-intervention.md": "f5b676526bdd76be2334320108fe189fb3f3865129f01065ac32f1552439684e",
+    "references/capabilities/nar-plot-skeleton.md": "5e77287da0a08b910b603674f6fe34859022d6d465469ab578edda0f7847d30b",
+    "references/capabilities/nar-postmodern-features.md": "4350f6e46b3ffe499cc979aa1d8d302a6e71dd712dfb45cb5f66a3e4b3230691",
+    "references/capabilities/nar-reliability.md": "55a2b4771f46e5ee7dac15e068d4cf5dcabbf072d4c099c5d1a648f63907c977",
+    "references/capabilities/nar-telling-showing.md": "fa89e4b41e9049167d59f0f25dcfe55fd82c616edc1b63c7c002e8ad4e0d6da9",
+    "references/capability-index.md": "345c2e6268974b6c628610d7f28c0ef0f438e1970965995c8a25d2036a063066",
+    "references/cheatsheet.md": "b8ed7cfe2fbf9a3beabaf592105275ec88483125f90272dd2f3da0a51289541b",
+    "references/glossary.md": "fc4cbbf201cd98f4417a18d248e52598a84e35a9c5e9af58a4a545001ad41907",
+    "references/overview.md": "8e0eb294ab5c33c6f2c9c3ddae28bfb368b88934a48c7a408cb6dfb2ac7b21b2"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.xushixue-daolun",
+  "bundle_sha256": "dba9993beb799c0b1d7ce247e43d79ec76f9939cf37378fc12e4cc915a126e1b",
+  "variant": "single",
+  "run_id": "run-20261122-104842-5b13d0",
+  "decision": {
+    "schema_version": 1,
+    "requested": "auto",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 7,
+    "capability_count": 14,
+    "reasons": [
+      "用户目的为 reference → single"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 7 个晋级 Skill，共 8 个可发现入口）",
+    "user_confirmed": false,
+    "preserve_strategy_on_update": true
+  }
+}
